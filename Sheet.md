@@ -500,28 +500,22 @@
 - Fruit Into Baskets => Leetcode - 904. Fruit Into Baskets
 - Longest Substring With At Most K Distinct Characters
 
-</details>
-
-<details>
-<summary>Medium Problems</summary>
-
 - longest repeating character replacement
-- Binary subarray with sum
-- Count number of nice subarrays
-- Number of substring containing all three characters
-
-</details>
-<br>
-
-<details>
-<summary>Hard Problems</summary>
-
-- Subarray with k different integers
 - Minimum Window Substring
 - Minimum Window Subsequence
 
 </details>
-<br>
+
+<details>
+<summary> Counting Subarrays / Substrings Problems </summary>
+
+- No. of Substrings Containing All 3 Characters => Leetcode - 1358. Number of Substrings Containing All Three Characters
+
+- Binary subarray with sum
+- Count number of nice subarrays
+- Subarray with k different integers
+
+</details>
 
 ## Step - 10 : Stack & Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]
 
