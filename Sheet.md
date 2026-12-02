@@ -480,7 +480,24 @@
 </details>
 <br>
 
-## Step - 9 : Sliding Window & Two Pointers
+## Step - 9 : Prefix Sum
+
+<details>
+<summary> Easy - Basic prefix sum & range queries </summary>
+
+- Leetcode - 1480. Running Sum of 1d Array
+- Leetcode - 303. Range Sum Query – Immutable
+- Leetcode - 1732. Find the Highest Altitude
+
+- 724. Find Pivot Index
+- 2574. Left and Right Sum Differences
+- 1991. Find the Middle Index in Array
+- 1588. Sum of All Odd Length Subarrays
+
+</details>
+<br>
+
+## Step - 10 : Sliding Window & Two Pointers
 
 <details>
 <summary> Constant Window </summary>
@@ -499,8 +516,8 @@
 - Max Consecutive Ones III => Leetcode - 1004. Max Consecutive Ones III
 - Fruit Into Baskets => Leetcode - 904. Fruit Into Baskets
 - Longest Substring With At Most K Distinct Characters
+- Longest Repeating Character Replacement => Leetcode - 424. Longest Repeating Character Replacement
 
-- longest repeating character replacement
 - Minimum Window Substring
 - Minimum Window Subsequence
 
@@ -511,13 +528,13 @@
 
 - No. of Substrings Containing All 3 Characters => Leetcode - 1358. Number of Substrings Containing All Three Characters
 
-- Binary subarray with sum
+- Binary subarrays with sum => Leetcode - 930. Binary Subarrays With Sum
 - Count number of nice subarrays
 - Subarray with k different integers
 
 </details>
 
-## Step - 10 : Stack & Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]
+## Step - 11 : Stack & Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]
 
 <details>
 <summary>Learning</summary>
@@ -578,7 +595,7 @@
 <br>
 
 
-## Step - 11 : Greedy Algorithms
+## Step - 12 : Greedy Algorithms
 
 <details>
 <summary>Easy</summary>
@@ -611,7 +628,7 @@
 <br>
 
 
-## Step - 12 : Binary Trees
+## Step - 13 : Binary Trees
 
 <details>
 <summary>Traversals</summary>
@@ -672,7 +689,7 @@
 </details>
 <br>
 
-## Step - 13 : Binary Search Trees
+## Step - 14 : Binary Search Trees
 
 <details>
 <summary>Concepts</summary>
@@ -705,7 +722,7 @@
 <br>
 
 
-## Step - 14 : Heaps [Learning, Medium and Hard Problems]
+## Step - 15 : Heaps [Learning, Medium and Hard Problems]
 
 <details>
 <summary>Learning</summary>
@@ -746,7 +763,7 @@
 <br>
 
 
-## Step - 15 : Graphs
+## Step - 16 : Graphs
 
 <details>
 <summary>Learning</summary>
@@ -843,7 +860,7 @@
 </details>
 <br>
 
-## Step - 16 : Dynamic Programming
+## Step - 17 : Dynamic Programming
 
 <details>
 <summary>Introduction to DP</summary>
@@ -964,7 +981,7 @@
 </details>
 <br>
 
-## Step - 17 : Tries
+## Step - 18 : Tries
 
 <details>
 <summary>Theory</summary>
@@ -987,7 +1004,7 @@
 </details>
 <br>
 
-## Step - 18 : Strings [Hard Problems]
+## Step - 19 : Strings [Hard Problems]
 
 <details>
 <summary>Hard Problems</summary>
