@@ -488,10 +488,9 @@
 - Leetcode - 1480. Running Sum of 1d Array
 - Leetcode - 303. Range Sum Query – Immutable
 - Leetcode - 1732. Find the Highest Altitude
+- Leetcode - 724. Find Pivot Index
+- Leetcode - 2574. Left and Right Sum Differences
 
-- 724. Find Pivot Index
-- 2574. Left and Right Sum Differences
-- 1991. Find the Middle Index in Array
 - 1588. Sum of All Odd Length Subarrays
 
 </details>
