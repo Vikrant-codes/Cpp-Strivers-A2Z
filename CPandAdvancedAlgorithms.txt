@@ -1,0 +1,135 @@
+----- 𝗖𝗣 
+
+𝗦𝘁𝗮𝗴𝗲 𝟭: 𝗖𝗣 𝗕𝗮𝘀𝗶𝗰𝘀
+4A — Watermelon
+71A — Way Too Long Words
+231A — Team
+158A — Next Round
+282A — Bit++
+50A — Domino piling
+263A — Beautiful Matrix
+112A — Petya and Strings
+339A — Helpful Maths
+281A — Word Capitalization
+
+𝗦𝘁𝗮𝗴𝗲 𝟮: 𝗠𝗮𝘁𝗵 + 𝗜𝗺𝗽𝗹𝗲𝗺𝗲𝗻𝘁𝗮𝘁𝗶𝗼𝗻
+546A — Soldier and Bananas
+734A — Anton and Danik
+791A — Bear and Big Brother
+116A — Tram
+160A — Twins
+266A — Stones on the Table
+785A — Anton and Polyhedrons
+443A — Anton and Letters
+118A — String Task
+520A — Pangram
+
+𝗦𝘁𝗮𝗴𝗲 𝟯: 𝗔𝗿𝗿𝗮𝘆𝘀 + 𝗦𝘁𝗿𝗶𝗻𝗴𝘀 + 𝗚𝗿𝗲𝗲𝗱𝘆
+1367A — Short Substrings
+1399A — Remove Smallest
+1472A — Cards for Friends
+1474A — Puzzle From the Future
+1399B — Gifts Fixing
+1490A — Dense Array
+1512A — Spy Detected!
+1512B — Almost Rectangle
+1538A — Stone Game
+155A — I_love_%username%
+
+𝗦𝘁𝗮𝗴𝗲 𝟰: 𝟴𝟬𝟬–𝟭𝟬𝟬𝟬 𝗥𝗮𝘁𝗲𝗱
+1352C — K-th Not Divisible by n
+1607A — Linear Keyboard
+1703A — YES or YES?
+1703B — ICPC Balloons
+1791A — Codeforces Checking
+1791B — Following Directions
+1791C — Prepend and Append
+1850A — To My Critics
+1850B — Ten Words of Wisdom
+1850C — Word on the Paper
+
+----- Additional Patterns 
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟭: 𝗦𝗶𝗲𝘃𝗲 𝗼𝗳 𝗘𝗿𝗮𝘁𝗼𝘀𝘁𝗵𝗲𝗻𝗲𝘀
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Prime numbers, prime queries, or counting primes.
+
+• LC 204 – Count Primes
+• CSES – Counting Divisors
+• CSES – Prime Multiples
+• CSES – Common Divisors
+• CSES – Sum of Divisors
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟮: 𝗦𝗣𝗙 (𝗦𝗺𝗮𝗹𝗹𝗲𝘀𝘁 𝗣𝗿𝗶𝗺𝗲 𝗙𝗮𝗰𝘁𝗼𝗿)
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Repeated prime factorization of many numbers.
+
+• CSES – Counting Divisors
+• CSES – Divisor Analysis
+• CSES – Common Divisors
+• CSES – Prime Multiples
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟯: 𝗙𝗮𝘀𝘁 𝗘𝘅𝗽𝗼𝗻𝗲𝗻𝘁𝗶𝗮𝘁𝗶𝗼𝗻
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Huge powers where repeated squaring is useful.
+
+• LC 50 – Pow(x, n)
+• CSES – Exponentiation
+• CSES – Exponentiation II
+• CSES – Fibonacci Numbers
+• CSES – Throwing Dice
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟰: 𝗠𝗼𝗱𝘂𝗹𝗮𝗿 𝗔𝗿𝗶𝘁𝗵𝗺𝗲𝘁𝗶𝗰
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Large calculations under modulo.
+
+• CSES – Exponentiation
+• CSES – Exponentiation II
+• CSES – Binomial Coefficients
+• CSES – Distributing Apples
+• CSES – Christmas Party
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟱: 𝗻𝗖𝗿 + 𝗠𝗼𝗱𝘂𝗹𝗮𝗿 𝗻𝗖𝗿
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Counting combinations or selections efficiently.
+
+• LC 118 – Pascal’s Triangle
+• LC 119 – Pascal’s Triangle II
+• LC 62 – Unique Paths
+• LC 77 – Combinations
+• CSES – Binomial Coefficients
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟲: 𝗙𝗲𝗻𝘄𝗶𝗰𝗸 𝗧𝗿𝗲𝗲 (𝗕𝗜𝗧)
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Prefix/range queries with point updates.
+
+• CSES – Dynamic Range Sum Queries
+• CSES – Range Update Queries
+• CSES – Salary Queries
+• CSES – Forest Queries II
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟳: 𝗦𝗲𝗴𝗺𝗲𝗻𝘁 𝗧𝗿𝗲𝗲
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Range queries with updates.
+
+• CSES – Dynamic Range Sum Queries
+• CSES – Hotel Queries
+• CSES – Range Queries and Copies
+• CSES – Polynomial Queries
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟴: 𝗟𝗮𝘇𝘆 𝗣𝗿𝗼𝗽𝗮𝗴𝗮𝘁𝗶𝗼𝗻
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Range updates combined with range queries.
+
+• CSES – Range Update Queries
+• CSES – Polynomial Queries
+• CSES – Range Queries and Copies
+• LC 2569 – Handling Sum Queries After Update
+• LC 732 – My Calendar III
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟵: 𝗦𝗽𝗮𝗿𝘀𝗲 𝗧𝗮𝗯𝗹𝗲
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Static range queries with no updates.
+
+• CSES – Static Range Minimum Queries
+• CSES – Static Range Sum Queries
+• CSES – Company Queries II
+• CSES – Range Queries
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟭𝟬: 𝗗𝗶𝗳𝗳𝗲𝗿𝗲𝗻𝗰𝗲 𝗔𝗿𝗿𝗮𝘆
+𝗥𝗲𝗰𝗼𝗴𝗻𝗶𝘇𝗲: Many range updates that can be processed together.
+
+• LC 1109 – Corporate Flight Bookings
+• LC 1094 – Car Pooling
+• LC 1589 – Maximum Sum Obtained of Any Permutation

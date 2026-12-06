@@ -1,0 +1,80 @@
+----- Recursion Patterns
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟭: 𝗦𝗵𝗿𝗶𝗻𝗸 𝘁𝗵𝗲 𝗣𝗿𝗼𝗯𝗹𝗲𝗺
+
+Use it when one problem becomes a smaller version of itself.
+f(n) → f(n-1)
+• Factorial
+• Reverse String
+• Linked List recursion
+LeetCode:
+• 344. Reverse String
+• 206. Reverse Linked List
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟮: 𝗠𝘂𝗹𝘁𝗶𝗽𝗹𝗲 𝗖𝗮𝗹𝗹𝘀
+
+Use it when one state branches into multiple smaller states.
+f(n) → f(n-1) + f(n-2)
+• Fibonacci
+• Climbing Stairs
+• Trees
+LeetCode:
+• 509. Fibonacci Number
+• 70. Climbing Stairs
+• 104. Maximum Depth of Binary Tree
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟯: 𝗧𝗮𝗸𝗲 𝗼𝗿 𝗦𝗸𝗶𝗽
+Use it when every element gives you a choice.
+Take → Solve
+Skip → Solve
+• Subsets
+• Subsequences
+• Subset Sum
+LeetCode:
+• 78. Subsets
+• 90. Subsets II
+• 491. Non-decreasing Subsequences
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟰: 𝗖𝗵𝗼𝗼𝘀𝗲 → 𝗘𝘅𝗽𝗹𝗼𝗿𝗲 → 𝗨𝗻𝗰𝗵𝗼𝗼𝘀𝗲
+
+Use it when you need to explore different possibilities.
+• Permutations
+• Combinations
+• Combination Sum
+• N-Queens
+LeetCode:
+• 46. Permutations
+• 39. Combination Sum
+• 51. N-Queens
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟱: 𝗗𝗶𝘃𝗶𝗱𝗲 → 𝗦𝗼𝗹𝘃𝗲 → 𝗖𝗼𝗺𝗯𝗶𝗻𝗲
+
+Use it when a problem can be divided into smaller independent parts.
+• Binary Search
+• Merge Sort
+• Maximum Subarray
+LeetCode:
+• 704. Binary Search
+• 912. Sort an Array
+• 53. Maximum Subarray
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟲: 𝗥𝗲𝗰𝘂𝗿𝘀𝗶𝗼𝗻 + 𝗦𝘁𝗮𝘁𝗲
+
+Use it when each call needs to carry information.
+• Index
+• Current Path
+• Remaining Target
+• Current Sum
+LeetCode:
+• 39. Combination Sum
+• 79. Word Search
+• 131. Palindrome Partitioning
+
+𝗣𝗮𝘁𝘁𝗲𝗿𝗻 𝟳: 𝗥𝗲𝗰𝘂𝗿𝘀𝗶𝗼𝗻 + 𝗠𝗲𝗺𝗼𝗶𝘇𝗮𝘁𝗶𝗼𝗻
+
+Use it when the same recursive states repeat.
+Recursion + Cache = Memoization
+LeetCode:
+• 70. Climbing Stairs
+• 198. House Robber
+• 322. Coin Change

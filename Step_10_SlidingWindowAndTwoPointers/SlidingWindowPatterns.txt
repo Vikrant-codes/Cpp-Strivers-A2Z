@@ -1,0 +1,101 @@
+----- Sliding window
+
+1. Fixed-Size Window Generic
+
+Pattern:
+Move a window of fixed length `k` across an array/string. For each window, maintain a running calculation sum, frequency, etc. and update as you slide.
+
+Example Problems:
+
+- Max Sum Subarray of Size K GFGhttps://lnkd.in/esbNK-hJ
+- Maximum Average Subarray I https://lnkd.in/e3C-xidr
+- Substrings of Size Three with Distinct Characters https://lnkd.in/efMUP6xC
+- Number of Sub-arrays of Size K and Average ≥ Threshold https://lnkd.in/eKgk_-3e
+
+2. Fixed-Size Window Requires STL/Advanced Container
+
+Pattern:
+Same as above, but need extra structures like deque, queue, hashmap to track max/min, negative values, or frequencies within the window.
+
+Example Problems:
+
+- First Negative Integer in Every Window of Size K GFGhttps://lnkd.in/eqnuBn-i
+- Sliding Window Maximum https://lnkd.in/eppz4fh9
+- Find All Anagrams in a String https://lnkd.in/eVp-9rNH
+
+3. Variable Size Window Generic
+
+Pattern:
+Expand the window until a certain condition is satisfied, then shrink from the left as needed. Used to find subarrays/strings that meet a flexible constraint.
+
+Example Problems:
+
+- Minimum Size Subarray Sum https://lnkd.in/ej9VutWu
+- Subarray Product Less Than K https://lnkd.in/etP75Tsm
+- Length of Longest Substring Without Repeating Characters https://lnkd.in/erc-fdgn
+
+4. “AT LEAST” vs “AT MOST” Sliding Window
+
+Pattern:
+When asked to count subarrays with “at least” or “at most” k certain elements, extend the window as long as condition holds, then count the number of valid subarrays in one go.
+
+Example Problems:
+
+- Count Subarrays Where Max Element Appears at Least K Times https://lnkd.in/eSjtNDN9
+- Number of Substrings Containing All Three Characters https://lnkd.in/e6BCcTy5
+- Count the Number of Good Subarrays https://lnkd.in/eFC2n7X5
+
+5. Exact K Using: exactk = atMostk - atMostk-1
+
+Pattern:
+To count subarrays with exactly K distinct elements, odd numbers, etc., count “at most K” minus “at most K-1”.
+
+Example Problems:
+
+- Binary Subarrays with Sum https://lnkd.in/epDmuP7P
+- Subarrays with K Different Integers https://lnkd.in/eQrZ8znb
+- Number of Subarrays with Exactly K Odd Numbers https://lnkd.in/eT6u6Cwc
+- Count Complete Subarrays in an Array https://lnkd.in/emkKAuDK
+
+6. Special Sliding Window Patterns
+
+Pattern:
+Custom requirements like finding all unique substrings, max/min values within window, or “circular” windows.
+
+Example Problems:
+
+- Find Repeated DNA Sequences https://lnkd.in/em5ZVE-3
+- K-Radius Subarray Averages https://lnkd.in/eZ-n8vRs
+- Alternating Groups II https://lnkd.in/etF43HJP
+
+7. Window Requiring Priority Queues/Heaps
+
+Pattern:
+When window queries need to support “find median”, “find max/min” and similar in Olog k.
+
+Example Problems:
+
+- Sliding Window Median https://lnkd.in/emJUkr6A
+- Continuous Subarrays https://lnkd.in/eEeN3pKf
+- Longest Continuous Subarray with Absolute Diff ≤ Limit https://lnkd.in/exXfSCa5
+
+8. Frequency / Anagram Pattern
+
+Pattern:
+Track character/element frequency in a moving window to detect permutations/anagrams.
+
+Example Problems:
+
+- Find All Anagrams in a String https://lnkd.in/eVp-9rNH
+- Permutation in String https://lnkd.in/emNgvgkZ
+
+9. “Nice” and “Balanced” Window Problems
+
+Pattern:
+Windows with complex validity constraints, unique characters, balanced letters, etc.
+
+Example Problems:
+
+- Longest Substring with At Most K Distinct Characters https://lnkd.in/efdZacWg
+- Fruit Into Baskets https://lnkd.in/ekv-kZfi
+- Replace the Substring for Balanced String https://lnkd.in/e7c4vJ6s

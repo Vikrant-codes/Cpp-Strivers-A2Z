@@ -167,6 +167,7 @@
 <details>
 <summary> Medium </summary>
 
+- Sum of all Subarrays
 - Majority Element I => Leetcode - 169. Majority Element
 - 2 Sum => Leetcode - 1. Two Sum
 - 2 Sum II => Leetcode - 167. Two Sum II - Input Array Is Sorted
