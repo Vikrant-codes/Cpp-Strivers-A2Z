@@ -497,6 +497,21 @@
 </details>
 <br>
 
+<details>
+<summary> Medium - Prefix Sum + Hashmap </summary>
+
+- 560. Subarray Sum Equals K
+- 525. Contiguous Array
+- 974. Subarray Sums Divisible by K
+- 523. Continuous Subarray Sum
+- 930. Binary Subarrays With Sum
+- 238. Product of Array Except Self
+- 1314. Matrix Block Sum
+- 304. Range Sum Query 2D – Immutable
+
+</details>
+<br>
+
 ## Step - 10 : Sliding Window & Two Pointers
 
 <details>

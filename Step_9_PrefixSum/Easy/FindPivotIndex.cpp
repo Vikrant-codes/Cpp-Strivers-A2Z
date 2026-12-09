@@ -39,7 +39,6 @@ using namespace std;
 
 // Brute Force Approach: Time Complexity : O(n²) __ Space Complexity : O(1)
 /*
->> Brute Force Approach — Intuition
 For every index i, calculate:
 - Sum of elements to the left of i.
 - Sum of elements to the right of i.
@@ -51,54 +50,80 @@ If both sums are equal, we have found our pivot index.
   - Both helper methods collectively takes O(n).
 - Space Complexity: O(1).
 */
-int getLeftSum(vector<int>& nums, int index) {
-    int sum = 0;
-
-    for(int i = 0; i < index; i++) {
-        sum += nums[i];
-    }
-    
-    return sum;
-}
-
-int getRightSum(vector<int>& nums, int index) {
-    int sum = 0;
-
-    for(int i = index + 1; i < nums.size(); i++) {
-        sum += nums[i];
-    }
-
-    return sum;
-}
-
 int pivotIndexBrute(vector<int>& nums) {
-    for(int i = 0; i < nums.size(); i++) {
-        
-        int leftSum = getLeftSum(nums, i);
-        int rightSum = getRightSum(nums, i);
+    int n = nums.size();
 
-        if(leftSum == rightSum) {
+    for (int i = 0; i < n; i++) {
+        int leftSum = 0, rightSum = 0;
+
+        for (int j = 0; j < i; j++)
+            leftSum += nums[j];
+
+        for (int j = i + 1; j < n; j++)
+            rightSum += nums[j];
+
+        if (leftSum == rightSum)
             return i;
-        }
     }
 
     return -1;
 }
 
-// Prefix Sum Approach: Time Complexity : O(n) __ Space Complexity : O(1)
+// Better Approach (Prefix Sum + Suffix Sum): Time Complexity : O(3n) __ Space Complexity : O(2n)
 /*
-The problem with brute force is that we're repeatedly calculating the same sums.
-First, calculate the totalSum of the array.
+>> Intuition:
+
+Instead of repeatedly calculating the left and right sums, precompute them.
+Maintain two arrays:
+- prefix[i] = sum of elements from index 0 to i.
+- suffix[i] = sum of elements from index i to n-1.
+For every index i:
+    leftSum = prefix[i - 1]
+    rightSum = suffix[i + 1]
+
+We need to handle the boundaries separately because index 0 has no elements to its left, 
+and index n-1 has no elements to its right.
+
+>> Complexity:
+- Time: O(3n) — building both arrays and checking every index.
+- Space: O(2n) — prefix and suffix arrays.
+*/
+int pivotIndexBetter(vector<int>& nums) {
+    int n = nums.size();
+
+    vector<int> prefix(n), suffix(n);
+
+    prefix[0] = nums[0];
+    for (int i = 1; i < n; i++)
+        prefix[i] = prefix[i - 1] + nums[i];
+
+    suffix[n - 1] = nums[n - 1];
+    for (int i = n - 2; i >= 0; i--)
+        suffix[i] = suffix[i + 1] + nums[i];
+
+    for (int i = 0; i < n; i++) {
+        int leftSum = (i == 0) ? 0 : prefix[i - 1];
+        int rightSum = (i == n - 1) ? 0 : suffix[i + 1];
+
+        if (leftSum == rightSum)
+            return i;
+    }
+
+    return -1;
+}
+
+// Optimal Approach: Time Complexity : O(2n) __ Space Complexity : O(1)
+/*
+>> Intuition: 
+Calculate the totalSum of the array.
 Now, while traversing the array, maintain a leftSum.
 We can calculate the right sum directly: rightSum = totalSum - leftSum - nums[i]
-
-Why?
-Because the total sum consists of three parts: totalSum = leftSum + nums[i] + rightSum
+This is because the total sum consists of three parts: totalSum = leftSum + nums[i] + rightSum
 Rearranging: rightSum = totalSum - leftSum - nums[i]
 Now we just need to check whether: leftSum = rightSum
 
 >> Complexity Analysis
-- Time Complexity: O(n)
+- Time Complexity: O(2n)
   - O(n) to calculate total sum.
   - O(n) to traverse and find the pivot.
 - Space Complexity: O(1).
