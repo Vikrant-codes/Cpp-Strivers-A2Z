@@ -1,107 +1,159 @@
 /*
-GFG - Count Inversions : Medium
+TUF - 131. Count Inversions : Hard
 
-Given an array of integers arr[]. Find the Inversion Count in the array.
-Two elements arr[i] and arr[j] form an inversion if arr[i] > arr[j] and i < j.
+Given an integer array nums. Return the number of inversions in the array.
+Two elements a[i] and a[j] form an inversion if a[i] > a[j] and i < j.
 
-Inversion Count: For an array, inversion count indicates how far (or close) the array is from being sorted. 
-> If the array is already sorted then the inversion count is 0.
-> If an array is sorted in the reverse order then the inversion count is the maximum. 
+— It indicates how close an array is to being sorted.
+— A sorted array has an inversion count of 0.
+— An array sorted in descending order has maximum inversion.
 
 Examples :-
 
-Input: arr[] = [2, 4, 1, 3, 5] __ Output: 3
-Explanation: The sequence 2, 4, 1, 3, 5 has three inversions (2, 1), (4, 1), (4, 3).
+Input: nums = [2, 3, 7, 1, 3, 5] __ Output: 5
+Explanation:
+The responsible indexes are:
+nums[0], nums[3], values: 2 > 1 & indexes: 0 < 3
+nums[1], nums[3], values: 3 > 1 & indexes: 1 < 3
+nums[2], nums[3], values: 7 > 1 & indexes: 2 < 3
+nums[2], nums[4], values: 7 > 3 & indexes: 2 < 4
+nums[2], nums[5], values: 7 > 5 & indexes: 2 < 5
 
-Input: arr[] = [2, 3, 4, 5, 6] __ Output: 0
-Explanation: As the sequence is already sorted so there is no inversion count.
+Input: nums = [-10, -5, 6, 11, 15, 17] __ Output: 0
+Explanation:
+nums is sorted, hence no inversions present.
 
-Input: arr[] = [10, 10, 10] __ Output: 0
-Explanation: As all the elements of array are same, so there is no inversion count.
-
-Constraints: 1 ≤ arr.size() ≤ 10^5 __ 1 ≤ arr[i] ≤ 10^4
+Constraints :-
+• 1 <= nums.length <= 10^5
+• -10^5 <= nums[i] <= 10^5
 */
 
 #include <bits/stdc++.h>
 using namespace std;
 
-// Brute Force Approach : Time Complexity : O(n ^ 2) __ Space Complexity : O(1)
-// Approach : For each element index i loop from i+1 to end and count the no of elements smaller than arr[i], return the total count for all elements
-int countInvBrute(vector<int> arr) {
-    int n = arr.size();
-    int cnt = 0;
-    for(int i=0; i<n; i++) {
-        for(int j=i+1; j<n; j++) {
-            if (arr[j] < arr[i]) cnt++;
+/*
+Problem: Count the number of pairs (i, j) such that: `i < j` and `nums[i] > nums[j]`
+An inversion basically means a larger element appears before a smaller element.
+*/
+
+// Brute Force: Time Complexity : O(n²) __ Space Complexity : O(1)
+/*
+Intuition: 
+Iterate over all possible pairs (i, j) where i < j. 
+If nums[i] > nums[j], we found an inversion, so increment the count.
+
+>> Complexity:
+- Time: O(n²) — checking every pair.
+- Space: O(1).
+*/ 
+long long countInversionsBrute(vector<int>& nums) {
+    int n = nums.size();
+    long long cnt = 0;
+
+    for (int i = 0; i < n; i++) {
+        for (int j = i + 1; j < n; j++) {
+            if (nums[i] > nums[j])
+                cnt++;
         }
     }
+
     return cnt;
 }
 
-// Optimal Approach (merge sort approach) : Time Complexity : O(n log n) __ Space Complexity : O(n)
+// Optimal Approach (Using Merge Sort): Time Complexity : O(n log n) __ Space Complexity : O(1)
 /*
-Approach :- Same as Merge Sort. Here while merging two sorted portions we check for inversion count by comparing the elements of left & right subarr 
-if left element is bigger it means there is an inversion and that right element will be a inversion pair for all the remaining elements of left subarr
-also. So we add mid-left+1 to inversion_count. After the whole array is sorted we get the inversion_count for the whole array. 
+>> Intuition
 
-Now to consider this count for various left & right sub-arrays we can either use a global count variable and update it in the merge function. Or 
-we can pass the count variable as a reference to the merge function and update it there.
+-> First, why Merge Sort?
+The key is to count inversions without checking every pair individually.
+
+Think about what happens when we divide the array into two halves:
+- Inversions entirely within the left half.
+- Inversions entirely within the right half.
+- Inversions where the first element is in the left half and the second is in the right half.
+
+We can recursively count the first two types by sorting each half using the merge-sort.
+
+-> How do we count cross inversions?
+
+Suppose the two sorted halves are:
+Left:  [2, 4, 6]
+Right: [1, 5, 7]
+
+During merging, compare the elements at the current pointers.
+initially, pointer i and j are at start of the two halves. so one pointer is at '2', and another at '1'. 
+
+— 2 > 1: This means 2 and every element after it in the left half (4, 6) are greater than 1.
+• So we have 3 inversions: (2,1), (4,1), (6,1).
+• Add `leftSize - i` to the count.
+• Move the right pointer forward.
+
+Why can we count them together?
+Because the left half is sorted. If its current element is greater than the right element, 
+every element after it in the left half must also be greater.
+
+- 2 < 5: No cross inversion with 5, so take 2 into the merged array.
+- Continue the merge in the same way.
+
+This is the important observation: 
+the sorted halves allow us to count multiple cross inversions in O(1), rather than checking every pair.
+
+>> Complexity:
+- Time: O(n log n) — merge sort has O(log n) levels, and merging across each level takes O(n).
+- Auxiliary space: O(n) — temporary array used during merging.
 */
 
-int merge(vector<int> &arr, int low, int mid, int high) {
+long long merge(vector<int>& arr, int low, int mid, int high) {
     vector<int> temp;
-    int left = low;
-    int right = mid+1;
-    int invCount = 0;
-        
-    while(left <= mid && right <= high) {
-        if (arr[left] <= arr[right]) {
-            temp.push_back(arr[left]);
-            left++;
+    int i = low, j = mid + 1;
+    long long cnt = 0;
+
+    while (i <= mid && j <= high) {
+        if (arr[i] <= arr[j]) {
+            temp.push_back(arr[i]);
+            i++;
         }
         else {
-            temp.push_back(arr[right]);
-            right++;
-            invCount += (mid - left + 1);
+            temp.push_back(arr[j]);
+            cnt += (mid - i + 1);
+            j++;
         }
     }
-        
-    while (left <= mid) {
-        temp.push_back(arr[left]);
-        left++;
+
+    while (i <= mid) {
+        temp.push_back(arr[i++]);
     }
-    while (right <= high) {
-        temp.push_back(arr[right]);
-        right++;
+
+    while (j <= high) {
+        temp.push_back(arr[j++]);
     }
-        
-    for(int i=low; i<=high; i++) {
-        arr[i] = temp[i - low];
+
+    for (int k = low; k <= high; k++) {
+        arr[k] = temp[k - low];
     }
-        
-    return invCount;
+
+    return cnt;
 }
-    
-int mergeSort(vector<int> &arr, int low, int high) {
-    int invCount = 0;
-    if (low >= high) return invCount;
-        
+
+long long mergeSort(vector<int>& arr, int low, int high) {
+    if (low >= high)
+        return 0;
+
     int mid = low + (high - low) / 2;
-        
-    invCount += mergeSort(arr, low, mid);
-    invCount += mergeSort(arr, mid+1, high);
-    invCount += merge(arr, low, mid, high);
-        
-    return invCount;
+
+    long long cnt = 0;
+
+    cnt += mergeSort(arr, low, mid);
+    cnt += mergeSort(arr, mid + 1, high);
+    cnt += merge(arr, low, mid, high);
+
+    return cnt;
 }
-    
-int inversionCount(vector<int> &arr) {
-    return mergeSort(arr, 0, arr.size()-1);
+
+long long countInversions(vector<int>& arr) {
+    return mergeSort(arr, 0, arr.size() - 1);
 }
 
 int main() {
-    vector<int> arr = {5, 3, 2, 4, 1};
-    int inv = inversionCount(arr);
-    cout << inv;
     return 0;
 }
