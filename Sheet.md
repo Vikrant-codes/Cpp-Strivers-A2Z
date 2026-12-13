@@ -197,9 +197,9 @@
 - Majority Element II => Leetcode - 229. Majority Element II
 - Find the repeating and missing number => Leetcode - 645. Set Mismatch
 - Count Inversions
+- Reverse Pairs => Leetcode - 493. Reverse Pairs
 
 
-- Reverse Pairs
 - Maximum Product Subarray
 - Merge two sorted array without extra space
 
