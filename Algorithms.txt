@@ -6,7 +6,6 @@
 | Dutch National Flag Algorithm — Problem: Sort an array of 0s, 1s and 2s
 | Kadane's Algorithm — Problem: Maximum SubArray Sum
 
-Modified Kadane's Algorithm --> Problem : Maximum SubArray Product (Array - Hard)
 Floyd’s Cycle Detection (Tortoise and Hare) Algorithm --> Problem : Detect loop in Linked List
 _____________________________________________________________________________________________________
 

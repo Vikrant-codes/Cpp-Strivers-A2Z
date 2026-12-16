@@ -136,11 +136,11 @@ These are the only three possibilities.
 Three possibilities for the maximum subarray
 
 Case 1 — Left half
-[ 2, -1, -3, 0, 1, 5 ]
+[ 1, 5, -1, -3, 0, 2 ]
 Maximum subarray lies completely in the left half.
 
 Case 2 — Right half
-[ 1, 5, -1, -3, 0, 2 ]
+[ 2, -1, -3, 0, 1, 5 ]
 Maximum subarray lies completely in the right half.
 
 Case 3 — Crossing the middle
