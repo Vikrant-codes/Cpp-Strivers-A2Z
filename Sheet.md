@@ -167,7 +167,6 @@
 <details>
 <summary> Medium </summary>
 
-- Sum of all Subarrays
 - Majority Element I => Leetcode - 169. Majority Element
 - 2 Sum => Leetcode - 1. Two Sum
 - 2 Sum II => Leetcode - 167. Two Sum II - Input Array Is Sorted
@@ -490,8 +489,8 @@
 - Leetcode - 1732. Find the Highest Altitude
 - Leetcode - 724. Find Pivot Index
 - Leetcode - 2574. Left and Right Sum Differences
-
-- 1588. Sum of All Odd Length Subarrays
+- Sum of all Subarrays
+- Leetcode - 1588. Sum of All Odd Length Subarrays
 
 </details>
 <br>
