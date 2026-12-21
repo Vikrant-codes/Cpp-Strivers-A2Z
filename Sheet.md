@@ -479,7 +479,21 @@
 </details>
 <br>
 
-## Step - 9 : Prefix Sum
+## Step - 9 : Hashing
+
+<details>
+<summary> FAQs </summary>
+
+- Longest Consecutive Sequence in an Array
+- Longest subarray with sum K
+- Largest Subarray with Sum 0
+- Count subarrays with given sum
+- Count subarrays with given xor K
+
+</details>
+<br>
+
+## Step - 10 : Prefix Sum
 
 <details>
 <summary> Easy - Basic prefix sum & range queries </summary>
@@ -510,7 +524,19 @@
 </details>
 <br>
 
-## Step - 10 : Sliding Window & Two Pointers
+<details>
+<summary> Hard - Advanced prefix sum problems </summary>
+
+- 1074. Number of Submatrices That Sum to Target
+- 862. Shortest Subarray with Sum at Least K
+- 327. Count of Range Sum
+- 363. Max Sum of Rectangle No Larger Than K
+- 689. Maximum Sum of 3 Non-Overlapping Subarrays
+
+</details>
+<br>
+
+## Step - 11 : Sliding Window & Two Pointers
 
 <details>
 <summary> Constant Window </summary>
@@ -547,7 +573,39 @@
 
 </details>
 
-## Step - 11 : Stack & Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]
+## Step - 12 : Greedy Algorithms
+
+<details>
+<summary>Easy</summary>
+
+- Assign Cookies
+- Fractional Knapsack Problem
+- Greedy algorithm to find minimum number of coins
+- Lemonade Change
+- Valid Parantheses Checker
+
+</details>
+<br>
+
+<details>
+<summary>Medium/Hard</summary>
+
+- N meetings in one room
+- Jump Game
+- Jump Game 2
+- Minimum number of platforms required for a railway
+- Job sequencing Problem
+- Candy
+- Program for Shortest Job First (or SJF) CPU Scheduling
+- Program for Least Recently Used (LRU) Page Replacement Algorithm
+- Insert Interval
+- Merge Intervals
+- Non-overlapping Intervals
+
+</details>
+<br>
+
+## Step - 13 : Stack & Queues [Learning, Pre-In-Post-fix, Monotonic Stack, Implementation]
 
 <details>
 <summary>Learning</summary>
@@ -607,41 +665,7 @@
 </details>
 <br>
 
-
-## Step - 12 : Greedy Algorithms
-
-<details>
-<summary>Easy</summary>
-
-- Assign Cookies
-- Fractional Knapsack Problem
-- Greedy algorithm to find minimum number of coins
-- Lemonade Change
-- Valid Parantheses Checker
-
-</details>
-<br>
-
-<details>
-<summary>Medium/Hard</summary>
-
-- N meetings in one room
-- Jump Game
-- Jump Game 2
-- Minimum number of platforms required for a railway
-- Job sequencing Problem
-- Candy
-- Program for Shortest Job First (or SJF) CPU Scheduling
-- Program for Least Recently Used (LRU) Page Replacement Algorithm
-- Insert Interval
-- Merge Intervals
-- Non-overlapping Intervals
-
-</details>
-<br>
-
-
-## Step - 13 : Binary Trees
+## Step - 14 : Binary Trees
 
 <details>
 <summary>Traversals</summary>
@@ -702,7 +726,7 @@
 </details>
 <br>
 
-## Step - 14 : Binary Search Trees
+## Step - 15 : Binary Search Trees
 
 <details>
 <summary>Concepts</summary>
@@ -734,8 +758,7 @@
 </details>
 <br>
 
-
-## Step - 15 : Heaps [Learning, Medium and Hard Problems]
+## Step - 16 : Heaps [Learning, Medium and Hard Problems]
 
 <details>
 <summary>Learning</summary>
@@ -775,8 +798,7 @@
 </details>
 <br>
 
-
-## Step - 16 : Graphs
+## Step - 17 : Graphs
 
 <details>
 <summary>Learning</summary>
@@ -873,7 +895,7 @@
 </details>
 <br>
 
-## Step - 17 : Dynamic Programming
+## Step - 18 : Dynamic Programming
 
 <details>
 <summary>Introduction to DP</summary>
@@ -994,7 +1016,7 @@
 </details>
 <br>
 
-## Step - 18 : Tries
+## Step - 19 : Tries
 
 <details>
 <summary>Theory</summary>
@@ -1017,7 +1039,7 @@
 </details>
 <br>
 
-## Step - 19 : Strings [Hard Problems]
+## Step - 20 : Strings [Hard Problems]
 
 <details>
 <summary>Hard Problems</summary>
