@@ -39,10 +39,13 @@ int main() {
     for (int x : st2) cout << x << " ";
     cout << endl;
 
-    // count() : returns the count of element in the set, since set contains only distinct values so it either returns 0 (if element not present in set) or 1
+    // count(x) : returns the count of element in the set, since set contains only distinct values so it either returns 0 (if element not present in set) or 1
 
     int cnt = st.count(2);
     int cnt2 = st.count(5); 
+
+    // contains(x) : return true/false considering x exists in the set or not
+    cout << st.contains(10) << endl;
 
     // lower_bound and upper_bound works in same way as in vectors but here no need to include algorithm header file as these are defined in set
     set<int> st_x = {1,2,3,4,5,6,7,8,9};

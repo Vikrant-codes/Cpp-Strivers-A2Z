@@ -1,6 +1,6 @@
 # Striver's A2Z Sheet + some extra problems
 
-## Step - 1 : Learn The Basics
+## Step - 1 : Learn The Basics ✅
 
 <details>
 <summary> Things to know in C++/Java/Python or any other language </summary>
@@ -102,7 +102,7 @@
 </details>
 <br>
 
-## Step - 2 : Learn Important Sorting Techniques
+## Step - 2 : Learn Important Sorting Techniques ✅
 
 <details>
 <summary> Sorting Algorithms </summary>
@@ -128,7 +128,7 @@
 </details>
 <br>
 
-## Step - 3 : Arrays
+## Step - 3 : Arrays ✅
 
 <details>
 <summary> Fundamentals </summary>
@@ -208,7 +208,7 @@
 </details>
 <br>
 
-## Step - 4 : Binary Search
+## Step - 4 : Binary Search ✅
 
 <details>
 <summary>BS on 1D Arrays</summary>
@@ -263,7 +263,7 @@
 </details>
 <br>
 
-## Step - 5 : Strings [Basics & Medium]
+## Step - 5 : Strings [Basics & Medium] ✅
 
 <details>
 <summary>Basic and Easy String Problems</summary>
@@ -294,7 +294,7 @@
 </details>
 <br>
 
-## Step - 6 : Linked List
+## Step - 6 : Linked List ✅
 
 <details>
 <summary>Learn 1D Linked List</summary>
@@ -371,7 +371,7 @@
 </details>
 <br>
 
-## Step - 7 : Recursion
+## Step - 7 : Recursion ⚠️
 
 <details>
 <summary> Get a Strong Hold </summary>
@@ -429,13 +429,13 @@
 - Sudoku Solver => Leetcode - 37. Sudoku Solver
 - M-Coloring Problem
 
-- Expression Add Operators
-- Word Break
+- Expression Add Operators ⚠️
+- Word Break ⚠️
 
 </details>
 <br>
 
-## Step - 8 : Bit Manipulation
+## Step - 8 : Bit Manipulation ✅
 
 <details>
 <summary> Introduction & Tricks </summary>
@@ -479,47 +479,87 @@
 </details>
 <br>
 
-## Step - 9 : Hashing
+## Step - 9 : Hashing ⚠️
 
 <details>
-<summary> FAQs </summary>
+<summary>Easy</summary>
 
-- Longest Consecutive Sequence in an Array
-- Longest subarray with sum K
-- Largest Subarray with Sum 0
-- Count subarrays with given sum
-- Count subarrays with given xor K
+- LeetCode - 217. Contains Duplicate ✅
+- LeetCode - 219. Contains Duplicate II ✅
+- LeetCode - 383. Ransom Note ✅
+
+- LeetCode - 387. First Unique Character in a String
+- LeetCode - 349. Intersection of Two Arrays
+- LeetCode - 350. Intersection of Two Arrays II
+- LeetCode - 202. Happy Number
 
 </details>
 <br>
 
-## Step - 10 : Prefix Sum
+<details>
+<summary>Medium - Frequency maps and grouping</summary>
+
+- LeetCode - 49. Group Anagrams
+- LeetCode - 347. Top K Frequent Elements
+- LeetCode - 451. Sort Characters By Frequency
+- Longest Consecutive Sequence in an Array => LeetCode - 128. Longest Consecutive Sequence
+- LeetCode - 36. Valid Sudoku
+- LeetCode - 1282. Group the People Given the Group Size They Belong To
+- LeetCode - 1426. Counting Elements
+- LeetCode - 454. 4Sum II
+
+</details>
+<br>
+
+<details>
+<summary>Hard - Advanced hashing</summary>
+
+- LeetCode - 30. Substring with Concatenation of All Words
+- LeetCode - 149. Max Points on a Line
+- LeetCode - 336. Palindrome Pairs
+- LeetCode - 381. Insert Delete GetRandom O(1) - Duplicates allowed
+- LeetCode - 460. LFU Cache
+- LeetCode - 432. All O'one Data Structure
+
+</details>
+
+## Step - 10 : Prefix Sum ⚠️
 
 <details>
 <summary> Easy - Basic prefix sum & range queries </summary>
 
-- Leetcode - 1480. Running Sum of 1d Array
-- Leetcode - 303. Range Sum Query – Immutable
-- Leetcode - 1732. Find the Highest Altitude
-- Leetcode - 724. Find Pivot Index
-- Leetcode - 2574. Left and Right Sum Differences
-- Sum of all Subarrays
-- Leetcode - 1588. Sum of All Odd Length Subarrays
+- Leetcode - 1480. Running Sum of 1d Array ✅
+- Leetcode - 303. Range Sum Query – Immutable ✅
+- Leetcode - 1732. Find the Highest Altitude ✅
+- Leetcode - 724. Find Pivot Index ✅
+- Leetcode - 2574. Left and Right Sum Differences ✅
+- Sum of all Subarrays ✅
+- Leetcode - 1588. Sum of All Odd Length Subarrays ✅
 
 </details>
 <br>
 
 <details>
-<summary> Medium - Prefix Sum + Hashmap </summary>
+<summary> Medium - Prefix Sum + HashMap </summary>
 
-- 560. Subarray Sum Equals K
-- 525. Contiguous Array
-- 974. Subarray Sums Divisible by K
-- 523. Continuous Subarray Sum
-- 930. Binary Subarrays With Sum
-- 238. Product of Array Except Self
-- 1314. Matrix Block Sum
-- 304. Range Sum Query 2D – Immutable
+- LeetCode - 560. Subarray Sum Equals K
+- LeetCode - 525. Contiguous Array
+- LeetCode - 974. Subarray Sums Divisible by K
+- LeetCode - 523. Continuous Subarray Sum
+- LeetCode - 238. Product of Array Except Self
+- Longest Subarray with Sum K
+- Largest Subarray with Sum 0
+- Count Subarrays with Given Sum
+- Count Subarrays with Given XOR K
+
+</details>
+<br>
+
+<details>
+<summary> Medium - 2D Prefix Sum </summary>
+
+- LeetCode - 1314. Matrix Block Sum
+- LeetCode - 304. Range Sum Query 2D – Immutable
 
 </details>
 <br>
@@ -527,24 +567,24 @@
 <details>
 <summary> Hard - Advanced prefix sum problems </summary>
 
-- 1074. Number of Submatrices That Sum to Target
-- 862. Shortest Subarray with Sum at Least K
-- 327. Count of Range Sum
-- 363. Max Sum of Rectangle No Larger Than K
-- 689. Maximum Sum of 3 Non-Overlapping Subarrays
+- LeetCode - 1074. Number of Submatrices That Sum to Target
+- LeetCode - 862. Shortest Subarray with Sum at Least K
+- LeetCode - 327. Count of Range Sum
+- LeetCode - 363. Max Sum of Rectangle No Larger Than K
+- LeetCode - 689. Maximum Sum of 3 Non-Overlapping Subarrays
 
 </details>
 <br>
 
-## Step - 11 : Sliding Window & Two Pointers
+## Step - 11 : Sliding Window & Two Pointers ⚠️
 
 <details>
 <summary> Constant Window </summary>
 
-- Maximum Packages within Time
-- Maximum Average Subarray => Leetcode - 643. Maximum Average Subarray I
-- Maximum no. of vowels in a fixed size substring => Leetcode - 1456. Maximum Number of Vowels in a Substring of Given Length
-- Maximum Points You Can Obtain from Cards => Leetcode - 1423. Maximum Points You Can Obtain from Cards
+- Max. Packages within Time
+- Max. Average Subarray => Leetcode - 643. Maximum Average Subarray I
+- Max. no. of vowels in a fixed size substring => Leetcode - 1456. Maximum Number of Vowels in a Substring of Given Length
+- Max. Points You Can Obtain from Cards => Leetcode - 1423. Maximum Points You Can Obtain from Cards
 
 </details>
 
@@ -557,8 +597,8 @@
 - Longest Substring With At Most K Distinct Characters
 - Longest Repeating Character Replacement => Leetcode - 424. Longest Repeating Character Replacement
 
-- Minimum Window Substring
-- Minimum Window Subsequence
+- Minimum Window Substring ⚠️
+- Minimum Window Subsequence ⚠️
 
 </details>
 
@@ -567,9 +607,9 @@
 
 - No. of Substrings Containing All 3 Characters => Leetcode - 1358. Number of Substrings Containing All Three Characters
 
-- Binary subarrays with sum => Leetcode - 930. Binary Subarrays With Sum
-- Count number of nice subarrays
-- Subarray with k different integers
+- Binary subarrays with sum => Leetcode - 930. Binary Subarrays With Sum ⚠️
+- Count number of nice subarrays ⚠️
+- Subarray with k different integers ⚠️
 
 </details>
 
