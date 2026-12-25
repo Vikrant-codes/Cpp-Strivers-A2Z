@@ -487,9 +487,9 @@
 - LeetCode - 217. Contains Duplicate ✅
 - LeetCode - 219. Contains Duplicate II ✅
 - LeetCode - 383. Ransom Note ✅
+- LeetCode - 387. First Unique Character in a String ✅
+- LeetCode - 349. Intersection of Two Arrays ✅
 
-- LeetCode - 387. First Unique Character in a String
-- LeetCode - 349. Intersection of Two Arrays
 - LeetCode - 350. Intersection of Two Arrays II
 - LeetCode - 202. Happy Number
 
